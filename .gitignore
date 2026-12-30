@@ -26,3 +26,4 @@ backups/
 # Build caches
 simulators/*/src/
 simulators/*/build/
+simulators/*/upstream/
